@@ -187,3 +187,11 @@ The implementation targets POSIX systems (Linux container judging environment an
 **Answer:**  
 You shouldn't believe that 100% represents real-world performance—and we explicitly disclaim it. Both the synthetic generator and the detector were written by our team during this hackathon. A 1.0 F1 score on a clean synthetic dataset only proves internal rule consistency against known models of behavior. When subjected to challenging edge cases (expired windows, scope mismatches, boundary conditions, out-of-session reads, and clock jitter), the detector achieves ~0.80–0.87 precision and ~94–125 false alerts per 1,000 benign events. It operates entirely without machine learning, embeddings, or `labels.csv`, using clear, deterministic state-tracking and graph rules. In real production, attackers use novel techniques, and false positive rates would be higher.  
 - **Documentation:** `README.md` (§Known limitations), `docs/evidence-sheet.md` (§Goal 6)
+
+---
+
+### 22. Does Key Identity Guard support device re-enrolment after device loss?
+**Answer:**  
+No. While the official challenge scenario describes an owner re-enrolling after device loss while other users retain access, our implementation does NOT support secure device re-enrolment. Because the adapter interface lacks authenticated administrative credentials or owner-identity proofs, implementing in-band re-enrolment would allow an attacker to un-revoke compromised accounts or reset credentials. To prevent state-reset attacks, repeated `setup` requests fail closed (`{"error": "state_already_initialized"}`). We explicitly and honestly document device re-enrolment as unsupported.  
+- **Code:** `team_app.py:60-61` (`state_already_initialized` fail-closed check)  
+- **Documentation:** `docs/threat-model.md` (§Adversaries), `README.md` (§Known limitations), `docs/two-page-brief.md` (§Adversaries)

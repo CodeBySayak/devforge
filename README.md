@@ -250,3 +250,5 @@ Process-per-request overhead is dominated (~35 ms) by Python interpreter startup
 5. **F1=1.0 on 22 events**: The practice set is too small to establish real-world accuracy. The evaluation script states this caveat in every result.
 
 6. **CPython memory erasure**: Sensitive byte variables (`shared_secret`, `session_key`) are overwritten with zeros, but CPython's memory management does not guarantee immediate physical memory clearing. Forward secrecy of memory cannot be guaranteed in Python.
+
+7. **Device re-enrolment not supported**: The official challenge scenario mentions an owner re-enrolling after device loss while other users retain access. Our current implementation does NOT support secure in-band device re-enrolment because the adapter interface does not authenticate owner or administrator identity proofs; allowing unauthenticated re-registration would introduce privilege escalation risks, and repeated `setup` is deliberately blocked to prevent state-reset attacks. We honestly disclaim device re-enrolment.
