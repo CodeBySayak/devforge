@@ -1,0 +1,2424 @@
+{
+  "synthetic": true,
+  "changes": [
+    {
+      "approval_id": "syn-chg-0001",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T07:30:00.000Z",
+      "valid_until_utc": "2026-02-01T08:00:10.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0002",
+      "approved_by": "user-admin-john",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T07:50:34.000Z",
+      "valid_until_utc": "2026-02-01T09:00:34.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0003",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T07:52:15.000Z",
+      "valid_until_utc": "2026-02-01T09:02:15.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0004",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-zara",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T07:57:55.000Z",
+      "valid_until_utc": "2026-02-01T08:32:55.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0005",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:58:24.000Z",
+      "valid_until_utc": "2026-02-01T09:03:24.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0006",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:58:31.000Z",
+      "valid_until_utc": "2026-02-01T09:03:31.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0007",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:58:38.000Z",
+      "valid_until_utc": "2026-02-01T09:03:38.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0008",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:58:57.000Z",
+      "valid_until_utc": "2026-02-01T09:03:57.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0009",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T07:34:30.000Z",
+      "valid_until_utc": "2026-02-01T08:04:40.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0010",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:04:40.000Z",
+      "valid_until_utc": "2026-02-01T07:04:40.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0011",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-quinn",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:00:26.000Z",
+      "valid_until_utc": "2026-02-01T08:35:26.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0012",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-zara",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:01:11.000Z",
+      "valid_until_utc": "2026-02-01T08:36:11.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0013",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:01:41.000Z",
+      "valid_until_utc": "2026-02-01T09:06:41.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0014",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:02:00.000Z",
+      "valid_until_utc": "2026-02-01T09:07:00.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0015",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:02:05.000Z",
+      "valid_until_utc": "2026-02-01T09:07:05.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0016",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:02:21.000Z",
+      "valid_until_utc": "2026-02-01T09:07:21.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0017",
+      "approved_by": "user-admin-john",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:07:39.000Z",
+      "valid_until_utc": "2026-02-01T07:07:39.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0018",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:07:50.000Z",
+      "valid_until_utc": "2026-02-01T07:07:50.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0019",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-zara",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:04:00.000Z",
+      "valid_until_utc": "2026-02-01T08:39:00.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0020",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:10:00.000Z",
+      "valid_until_utc": "2026-02-01T07:10:00.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0021",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:05:09.000Z",
+      "valid_until_utc": "2026-02-01T09:10:09.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0022",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:05:13.000Z",
+      "valid_until_utc": "2026-02-01T09:10:13.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0023",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:05:17.000Z",
+      "valid_until_utc": "2026-02-01T09:10:17.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0024",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:05:35.000Z",
+      "valid_until_utc": "2026-02-01T09:10:35.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0025",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-zara",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:06:32.000Z",
+      "valid_until_utc": "2026-02-01T08:41:32.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0026",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:11:53.000Z",
+      "valid_until_utc": "2026-02-01T07:11:53.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0027",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:07:29.000Z",
+      "valid_until_utc": "2026-02-01T09:12:29.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0028",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:07:32.000Z",
+      "valid_until_utc": "2026-02-01T09:12:32.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0029",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:07:36.000Z",
+      "valid_until_utc": "2026-02-01T09:12:36.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0030",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T07:43:21.000Z",
+      "valid_until_utc": "2026-02-01T08:13:31.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0031",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T07:43:31.000Z",
+      "valid_until_utc": "2026-02-01T08:13:41.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0032",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-zara",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:09:41.000Z",
+      "valid_until_utc": "2026-02-01T08:44:41.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0033",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:05:06.000Z",
+      "valid_until_utc": "2026-02-01T09:15:06.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0034",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:11:14.000Z",
+      "valid_until_utc": "2026-02-01T09:16:14.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0035",
+      "approved_by": "user-admin-john",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:11:16.000Z",
+      "valid_until_utc": "2026-02-01T09:16:16.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0036",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:11:20.000Z",
+      "valid_until_utc": "2026-02-01T09:16:20.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0037",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T07:49:08.000Z",
+      "valid_until_utc": "2026-02-01T08:19:18.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0038",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T07:50:10.000Z",
+      "valid_until_utc": "2026-02-01T08:20:20.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0039",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:15:20.000Z",
+      "valid_until_utc": "2026-02-01T09:20:20.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0040",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:15:29.000Z",
+      "valid_until_utc": "2026-02-01T09:20:29.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0041",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:15:31.000Z",
+      "valid_until_utc": "2026-02-01T09:20:31.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0042",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:15:46.000Z",
+      "valid_until_utc": "2026-02-01T09:20:46.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0043",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:21:08.000Z",
+      "valid_until_utc": "2026-02-01T07:21:08.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0044",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T07:51:59.000Z",
+      "valid_until_utc": "2026-02-01T08:22:09.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0045",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:22:21.000Z",
+      "valid_until_utc": "2026-02-01T07:22:21.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0046",
+      "approved_by": "user-admin-john",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:12:33.000Z",
+      "valid_until_utc": "2026-02-01T09:22:33.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0047",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:18:18.000Z",
+      "valid_until_utc": "2026-02-01T09:23:18.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0048",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:18:30.000Z",
+      "valid_until_utc": "2026-02-01T09:23:30.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0049",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:18:49.000Z",
+      "valid_until_utc": "2026-02-01T09:23:49.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0050",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:19:03.000Z",
+      "valid_until_utc": "2026-02-01T09:24:03.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0051",
+      "approved_by": "user-admin-john",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:24:23.000Z",
+      "valid_until_utc": "2026-02-01T07:24:23.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0052",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T07:55:02.000Z",
+      "valid_until_utc": "2026-02-01T08:25:12.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0053",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:20:34.000Z",
+      "valid_until_utc": "2026-02-01T09:25:34.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0054",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:20:36.000Z",
+      "valid_until_utc": "2026-02-01T09:25:36.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0055",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:25:40.000Z",
+      "valid_until_utc": "2026-02-01T07:25:40.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0056",
+      "approved_by": "user-admin-john",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:17:22.000Z",
+      "valid_until_utc": "2026-02-01T09:27:22.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0057",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:17:34.000Z",
+      "valid_until_utc": "2026-02-01T09:27:34.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0058",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:23:24.000Z",
+      "valid_until_utc": "2026-02-01T09:28:24.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0059",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:23:40.000Z",
+      "valid_until_utc": "2026-02-01T09:28:40.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0060",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:23:49.000Z",
+      "valid_until_utc": "2026-02-01T09:28:49.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0061",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:24:08.000Z",
+      "valid_until_utc": "2026-02-01T09:29:08.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0062",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T07:59:17.000Z",
+      "valid_until_utc": "2026-02-01T08:29:27.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0063",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:25:11.000Z",
+      "valid_until_utc": "2026-02-01T09:30:11.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0064",
+      "approved_by": "user-admin-john",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:25:30.000Z",
+      "valid_until_utc": "2026-02-01T09:30:30.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0065",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:25:47.000Z",
+      "valid_until_utc": "2026-02-01T09:30:47.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0066",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:26:04.000Z",
+      "valid_until_utc": "2026-02-01T09:31:04.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0067",
+      "approved_by": "user-admin-john",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:26:10.000Z",
+      "valid_until_utc": "2026-02-01T09:31:10.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0068",
+      "approved_by": "user-admin-john",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:26:24.000Z",
+      "valid_until_utc": "2026-02-01T09:31:24.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0069",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:26:28.000Z",
+      "valid_until_utc": "2026-02-01T09:31:28.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0070",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:27:12.000Z",
+      "valid_until_utc": "2026-02-01T09:32:12.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0071",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:27:29.000Z",
+      "valid_until_utc": "2026-02-01T09:32:29.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0072",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:27:42.000Z",
+      "valid_until_utc": "2026-02-01T09:32:42.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0073",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:03:04.000Z",
+      "valid_until_utc": "2026-02-01T08:33:14.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0074",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:23:14.000Z",
+      "valid_until_utc": "2026-02-01T09:33:14.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0075",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:03:30.000Z",
+      "valid_until_utc": "2026-02-01T08:33:40.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0076",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-quinn",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:29:47.000Z",
+      "valid_until_utc": "2026-02-01T09:04:47.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0077",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:35:42.000Z",
+      "valid_until_utc": "2026-02-01T07:35:42.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0078",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:31:02.000Z",
+      "valid_until_utc": "2026-02-01T09:36:02.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0079",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:31:18.000Z",
+      "valid_until_utc": "2026-02-01T09:36:18.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0080",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:31:30.000Z",
+      "valid_until_utc": "2026-02-01T09:36:30.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0081",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:27:18.000Z",
+      "valid_until_utc": "2026-02-01T09:37:18.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0082",
+      "approved_by": "user-admin-john",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:32:48.000Z",
+      "valid_until_utc": "2026-02-01T09:37:48.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0083",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:33:03.000Z",
+      "valid_until_utc": "2026-02-01T09:38:03.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0084",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:33:19.000Z",
+      "valid_until_utc": "2026-02-01T09:38:19.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0085",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:33:55.000Z",
+      "valid_until_utc": "2026-02-01T09:38:55.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0086",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:34:04.000Z",
+      "valid_until_utc": "2026-02-01T09:39:04.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0087",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:09:20.000Z",
+      "valid_until_utc": "2026-02-01T08:39:30.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0088",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:35:10.000Z",
+      "valid_until_utc": "2026-02-01T09:40:10.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0089",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:35:14.000Z",
+      "valid_until_utc": "2026-02-01T09:40:14.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0090",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:36:15.000Z",
+      "valid_until_utc": "2026-02-01T09:41:15.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0091",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:36:23.000Z",
+      "valid_until_utc": "2026-02-01T09:41:23.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0092",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:36:27.000Z",
+      "valid_until_utc": "2026-02-01T09:41:27.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0093",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:36:46.000Z",
+      "valid_until_utc": "2026-02-01T09:41:46.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0094",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:12:01.000Z",
+      "valid_until_utc": "2026-02-01T08:42:11.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0095",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:32:41.000Z",
+      "valid_until_utc": "2026-02-01T09:42:41.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0096",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:43:30.000Z",
+      "valid_until_utc": "2026-02-01T07:43:30.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0097",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:43:44.000Z",
+      "valid_until_utc": "2026-02-01T07:43:44.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0098",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:34:00.000Z",
+      "valid_until_utc": "2026-02-01T09:44:00.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0099",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:39:12.000Z",
+      "valid_until_utc": "2026-02-01T09:44:12.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0100",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:39:22.000Z",
+      "valid_until_utc": "2026-02-01T09:44:22.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0101",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:39:39.000Z",
+      "valid_until_utc": "2026-02-01T09:44:39.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0102",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:39:49.000Z",
+      "valid_until_utc": "2026-02-01T09:44:49.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0103",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:45:06.000Z",
+      "valid_until_utc": "2026-02-01T07:45:06.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0104",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:15:18.000Z",
+      "valid_until_utc": "2026-02-01T08:45:28.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0105",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:45:28.000Z",
+      "valid_until_utc": "2026-02-01T07:45:28.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0106",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:40:55.000Z",
+      "valid_until_utc": "2026-02-01T09:45:55.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0107",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:41:14.000Z",
+      "valid_until_utc": "2026-02-01T09:46:14.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0108",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:41:22.000Z",
+      "valid_until_utc": "2026-02-01T09:46:22.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0109",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:47:46.000Z",
+      "valid_until_utc": "2026-02-01T07:47:46.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0110",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:43:20.000Z",
+      "valid_until_utc": "2026-02-01T09:48:20.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0111",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:43:32.000Z",
+      "valid_until_utc": "2026-02-01T09:48:32.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0112",
+      "approved_by": "user-admin-john",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:39:21.000Z",
+      "valid_until_utc": "2026-02-01T09:49:21.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0113",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:45:15.000Z",
+      "valid_until_utc": "2026-02-01T09:50:15.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0114",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:45:33.000Z",
+      "valid_until_utc": "2026-02-01T09:50:33.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0115",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:45:49.000Z",
+      "valid_until_utc": "2026-02-01T09:50:49.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0116",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:50:51.000Z",
+      "valid_until_utc": "2026-02-01T07:50:51.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0117",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:50:57.000Z",
+      "valid_until_utc": "2026-02-01T07:50:57.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0118",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:21:09.000Z",
+      "valid_until_utc": "2026-02-01T08:51:19.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0119",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:22:22.000Z",
+      "valid_until_utc": "2026-02-01T08:52:32.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0120",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:47:32.000Z",
+      "valid_until_utc": "2026-02-01T09:52:32.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0121",
+      "approved_by": "user-admin-john",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:47:38.000Z",
+      "valid_until_utc": "2026-02-01T09:52:38.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0122",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:47:58.000Z",
+      "valid_until_utc": "2026-02-01T09:52:58.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0123",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:43:05.000Z",
+      "valid_until_utc": "2026-02-01T09:53:05.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0124",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:54:55.000Z",
+      "valid_until_utc": "2026-02-01T07:54:55.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0125",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:26:36.000Z",
+      "valid_until_utc": "2026-02-01T08:56:46.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0126",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:26:46.000Z",
+      "valid_until_utc": "2026-02-01T08:56:56.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0127",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:26:56.000Z",
+      "valid_until_utc": "2026-02-01T08:57:06.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0128",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:47:25.000Z",
+      "valid_until_utc": "2026-02-01T09:57:25.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0129",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T06:57:57.000Z",
+      "valid_until_utc": "2026-02-01T07:57:57.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0130",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:49:03.000Z",
+      "valid_until_utc": "2026-02-01T09:59:03.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0131",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-quinn",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:54:38.000Z",
+      "valid_until_utc": "2026-02-01T09:29:38.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0132",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:31:10.000Z",
+      "valid_until_utc": "2026-02-01T09:01:20.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0133",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:01:20.000Z",
+      "valid_until_utc": "2026-02-01T08:01:20.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0134",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:31:26.000Z",
+      "valid_until_utc": "2026-02-01T09:01:36.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0135",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:01:36.000Z",
+      "valid_until_utc": "2026-02-01T08:01:36.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0136",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:51:53.000Z",
+      "valid_until_utc": "2026-02-01T10:01:53.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0137",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:57:06.000Z",
+      "valid_until_utc": "2026-02-01T10:02:06.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0138",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:57:08.000Z",
+      "valid_until_utc": "2026-02-01T10:02:08.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0139",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:57:14.000Z",
+      "valid_until_utc": "2026-02-01T10:02:14.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0140",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T08:52:33.000Z",
+      "valid_until_utc": "2026-02-01T10:02:33.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0141",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-zara",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:58:01.000Z",
+      "valid_until_utc": "2026-02-01T09:33:01.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0142",
+      "approved_by": "user-admin-john",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:58:32.000Z",
+      "valid_until_utc": "2026-02-01T10:03:32.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0143",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:58:49.000Z",
+      "valid_until_utc": "2026-02-01T10:03:49.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0144",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:59:05.000Z",
+      "valid_until_utc": "2026-02-01T10:04:05.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0145",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T08:59:23.000Z",
+      "valid_until_utc": "2026-02-01T10:04:23.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0146",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:02:17.000Z",
+      "valid_until_utc": "2026-02-01T10:07:17.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0147",
+      "approved_by": "user-admin-john",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:02:21.000Z",
+      "valid_until_utc": "2026-02-01T10:07:21.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0148",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:38:15.000Z",
+      "valid_until_utc": "2026-02-01T09:08:25.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0149",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:08:52.000Z",
+      "valid_until_utc": "2026-02-01T08:08:52.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0150",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:06:17.000Z",
+      "valid_until_utc": "2026-02-01T10:11:17.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0151",
+      "approved_by": "user-admin-john",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:06:29.000Z",
+      "valid_until_utc": "2026-02-01T10:11:29.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0152",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:11:39.000Z",
+      "valid_until_utc": "2026-02-01T08:11:39.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0153",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:11:56.000Z",
+      "valid_until_utc": "2026-02-01T08:11:56.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0154",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T09:02:29.000Z",
+      "valid_until_utc": "2026-02-01T10:12:29.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0155",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:07:32.000Z",
+      "valid_until_utc": "2026-02-01T10:12:32.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0156",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:07:40.000Z",
+      "valid_until_utc": "2026-02-01T10:12:40.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0157",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T09:03:13.000Z",
+      "valid_until_utc": "2026-02-01T10:13:13.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0158",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T09:05:48.000Z",
+      "valid_until_utc": "2026-02-01T10:15:48.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0159",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:16:08.000Z",
+      "valid_until_utc": "2026-02-01T08:16:08.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0160",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-quinn",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T09:12:27.000Z",
+      "valid_until_utc": "2026-02-01T09:47:27.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0161",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:12:58.000Z",
+      "valid_until_utc": "2026-02-01T10:17:58.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0162",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:13:01.000Z",
+      "valid_until_utc": "2026-02-01T10:18:01.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0163",
+      "approved_by": "user-admin-john",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:13:05.000Z",
+      "valid_until_utc": "2026-02-01T10:18:05.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0164",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T09:08:21.000Z",
+      "valid_until_utc": "2026-02-01T10:18:21.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0165",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:18:59.000Z",
+      "valid_until_utc": "2026-02-01T08:18:59.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0166",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:49:03.000Z",
+      "valid_until_utc": "2026-02-01T09:19:13.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0167",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-zara",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T09:14:37.000Z",
+      "valid_until_utc": "2026-02-01T09:49:37.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0168",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:49:52.000Z",
+      "valid_until_utc": "2026-02-01T09:20:02.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0169",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T09:10:38.000Z",
+      "valid_until_utc": "2026-02-01T10:20:38.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0170",
+      "approved_by": "user-admin-john",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:22:40.000Z",
+      "valid_until_utc": "2026-02-01T08:22:40.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0171",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-eve",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T08:52:58.000Z",
+      "valid_until_utc": "2026-02-01T09:23:08.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0172",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T09:13:08.000Z",
+      "valid_until_utc": "2026-02-01T10:23:08.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0173",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T09:13:55.000Z",
+      "valid_until_utc": "2026-02-01T10:23:55.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0174",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T09:14:11.000Z",
+      "valid_until_utc": "2026-02-01T10:24:11.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0175",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:19:28.000Z",
+      "valid_until_utc": "2026-02-01T10:24:28.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0176",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:19:46.000Z",
+      "valid_until_utc": "2026-02-01T10:24:46.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0177",
+      "approved_by": "user-admin-john",
+      "subject": "user-bob",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:19:54.000Z",
+      "valid_until_utc": "2026-02-01T10:24:54.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0178",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:24:57.000Z",
+      "valid_until_utc": "2026-02-01T08:24:57.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0179",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-zara",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T09:20:34.000Z",
+      "valid_until_utc": "2026-02-01T09:55:34.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0180",
+      "approved_by": "user-admin-john",
+      "subject": "user-dave",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:26:20.000Z",
+      "valid_until_utc": "2026-02-01T08:26:20.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0181",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T09:17:31.000Z",
+      "valid_until_utc": "2026-02-01T10:27:31.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0182",
+      "approved_by": "user-admin-john",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "billing"
+      ],
+      "valid_from_utc": "2026-02-01T09:18:24.000Z",
+      "valid_until_utc": "2026-02-01T10:28:24.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0183",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:23:55.000Z",
+      "valid_until_utc": "2026-02-01T10:28:55.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0184",
+      "approved_by": "user-admin-john",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:24:13.000Z",
+      "valid_until_utc": "2026-02-01T10:29:13.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0185",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-zara",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T09:24:59.000Z",
+      "valid_until_utc": "2026-02-01T09:59:59.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0186",
+      "approved_by": "user-admin-john",
+      "subject": "user-frank",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T07:30:25.000Z",
+      "valid_until_utc": "2026-02-01T08:30:25.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0187",
+      "approved_by": "user-admin-john",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "operator",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:26:03.000Z",
+      "valid_until_utc": "2026-02-01T10:31:03.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0188",
+      "approved_by": "user-admin-john",
+      "subject": "user-alice",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:26:14.000Z",
+      "valid_until_utc": "2026-02-01T10:31:14.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0189",
+      "approved_by": "user-admin-john",
+      "subject": "user-carol",
+      "operation": "grant_role",
+      "role": "report-reader",
+      "scope": [
+        "reports",
+        "identity"
+      ],
+      "valid_from_utc": "2026-02-01T09:26:24.000Z",
+      "valid_until_utc": "2026-02-01T10:31:24.000Z"
+    },
+    {
+      "approval_id": "syn-chg-0190",
+      "approved_by": "user-admin-sarah",
+      "subject": "user-attacker-quinn",
+      "operation": "grant_role",
+      "role": "viewer",
+      "scope": [
+        "identity",
+        "reports"
+      ],
+      "valid_from_utc": "2026-02-01T09:27:31.000Z",
+      "valid_until_utc": "2026-02-01T10:02:31.000Z"
+    }
+  ]
+}

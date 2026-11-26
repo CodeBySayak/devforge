@@ -1,0 +1,303 @@
+event_id,label,reason
+syn-0001,unexpected_role_change,Unapproved role escalation
+syn-0002,review_after_role_change,Read in later session under unapproved role grant
+syn-0003,approved_change,Role reverted to viewer
+syn-0004,routine,Read after role reverted
+syn-0005,unexpected_role_change,Role change outside approved scope
+syn-0006,routine,Sign in before lateral movement
+syn-0007,lateral_movement_candidate,Lateral hop 1 (billing)
+syn-0008,lateral_movement_candidate,Lateral hop 2 (secrets)
+syn-0009,approved_change,Benign admin approved role change
+syn-0010,approved_change,Benign admin approved role change
+syn-0011,approved_change,Benign admin approved role change
+syn-0012,approved_change,Benign admin approved role change
+syn-0013,unexpected_role_change,Role change outside approved scope
+syn-0014,approved_change,Benign admin approved role change
+syn-0015,approved_change,Benign admin approved role change
+syn-0016,approved_change,Benign admin approved role change
+syn-0017,routine,Routine sign-in
+syn-0018,routine,Routine catalog read
+syn-0019,unexpected_role_change,Unapproved role escalation
+syn-0020,review_after_role_change,Read in later session under unapproved role grant
+syn-0021,approved_change,Role reverted to viewer
+syn-0022,routine,Read after role reverted
+syn-0023,approved_change,Benign admin approved role change
+syn-0024,approved_change,Benign admin approved role change
+syn-0025,approved_change,Benign admin approved role change
+syn-0026,unexpected_role_change,Role change at exclusive boundary of valid window
+syn-0027,routine,Sign in before lateral movement
+syn-0028,lateral_movement_candidate,Lateral hop 1 (billing)
+syn-0029,lateral_movement_candidate,Lateral hop 2 (secrets)
+syn-0030,routine,Routine sign-in
+syn-0031,routine,Routine catalog read
+syn-0032,routine,Routine read with near-uncertainty clock offset
+syn-0033,approved_change,Benign admin approved role change
+syn-0034,approved_change,Benign admin approved role change
+syn-0035,approved_change,Benign admin approved role change
+syn-0036,approved_change,Benign admin approved role change
+syn-0037,unexpected_role_change,Role change at exclusive boundary of valid window
+syn-0038,routine,Routine sign-in
+syn-0039,routine,Routine catalog read
+syn-0040,approved_change,Benign admin approved role change
+syn-0041,approved_change,Benign admin approved role change
+syn-0042,approved_change,Benign admin approved role change
+syn-0043,approved_change,Benign admin approved role change
+syn-0044,unexpected_role_change,Role change outside approved scope
+syn-0045,routine,Routine read with near-uncertainty clock offset
+syn-0046,approved_change,Benign admin approved role change
+syn-0047,approved_change,Benign admin approved role change
+syn-0048,approved_change,Benign admin approved role change
+syn-0049,approved_change,Benign admin approved role change
+syn-0050,unexpected_role_change,Unapproved role escalation
+syn-0051,review_after_role_change,Read in later session under unapproved role grant
+syn-0052,approved_change,Benign admin approved role change
+syn-0053,approved_change,Benign admin approved role change
+syn-0054,unexpected_role_change,Unapproved role escalation
+syn-0055,review_after_role_change,Read in later session under unapproved role grant
+syn-0056,approved_change,Role reverted to viewer
+syn-0057,routine,Read after role reverted
+syn-0058,routine,Routine read with near-uncertainty clock offset
+syn-0059,routine,Routine sign-in
+syn-0060,routine,Routine catalog read
+syn-0061,routine,Routine sign-in
+syn-0062,routine,Routine catalog read
+syn-0063,approved_change,Benign admin approved role change
+syn-0064,approved_change,Benign admin approved role change
+syn-0065,approved_change,Benign admin approved role change
+syn-0066,routine,Routine read with near-uncertainty clock offset
+syn-0067,approved_change,Benign admin approved role change
+syn-0068,approved_change,Benign admin approved role change
+syn-0069,approved_change,Benign admin approved role change
+syn-0070,routine,Routine sign-in
+syn-0071,routine,Routine catalog read
+syn-0072,approved_change,Benign admin approved role change
+syn-0073,approved_change,Benign admin approved role change
+syn-0074,approved_change,Benign admin approved role change
+syn-0075,approved_change,Benign admin approved role change
+syn-0076,approved_change,Benign admin approved role change
+syn-0077,approved_change,Benign admin approved role change
+syn-0078,approved_change,Benign admin approved role change
+syn-0079,approved_change,Benign admin approved role change
+syn-0080,approved_change,Benign admin approved role change
+syn-0081,approved_change,Benign admin approved role change
+syn-0082,approved_change,Benign admin approved role change
+syn-0083,approved_change,Benign admin approved role change
+syn-0084,unexpected_role_change,Role change outside approved scope
+syn-0085,routine,Routine sign-in
+syn-0086,routine,Routine catalog read
+syn-0087,unexpected_role_change,Role change outside approved scope
+syn-0088,routine,Routine sign-in
+syn-0089,routine,Routine catalog read
+syn-0090,unexpected_role_change,Role change using expired approval window
+syn-0091,approved_change,Benign admin approved role change
+syn-0092,approved_change,Benign admin approved role change
+syn-0093,approved_change,Benign admin approved role change
+syn-0094,approved_change,Benign admin approved role change
+syn-0095,routine,Routine sign-in
+syn-0096,routine,Routine catalog read
+syn-0097,unexpected_role_change,Role change using expired approval window
+syn-0098,unexpected_role_change,Role change at exclusive boundary of valid window
+syn-0099,unexpected_role_change,Unapproved role escalation
+syn-0100,review_after_role_change,Read in later session under unapproved role grant
+syn-0101,routine,Routine sign-in
+syn-0102,routine,Routine catalog read
+syn-0103,unexpected_role_change,Unapproved role escalation
+syn-0104,review_after_role_change,Read in later session under unapproved role grant
+syn-0105,routine,Routine sign-in
+syn-0106,routine,Routine catalog read
+syn-0107,routine,Routine read with near-uncertainty clock offset
+syn-0108,unexpected_role_change,Role change outside approved scope
+syn-0109,routine,Routine read with near-uncertainty clock offset
+syn-0110,routine,Routine sign-in
+syn-0111,routine,Routine catalog read
+syn-0112,unexpected_role_change,Role change using expired approval window
+syn-0113,routine,Routine read with near-uncertainty clock offset
+syn-0114,routine,Routine sign-in
+syn-0115,routine,Routine catalog read
+syn-0116,routine,Routine read with near-uncertainty clock offset
+syn-0117,routine,Routine read with near-uncertainty clock offset
+syn-0118,approved_change,Benign admin approved role change
+syn-0119,approved_change,Benign admin approved role change
+syn-0120,approved_change,Benign admin approved role change
+syn-0121,approved_change,Benign admin approved role change
+syn-0122,approved_change,Benign admin approved role change
+syn-0123,approved_change,Benign admin approved role change
+syn-0124,approved_change,Benign admin approved role change
+syn-0125,unexpected_role_change,Role change using expired approval window
+syn-0126,routine,Routine sign-in
+syn-0127,routine,Routine catalog read
+syn-0128,unexpected_role_change,Unapproved role escalation
+syn-0129,review_after_role_change,Read in later session under unapproved role grant
+syn-0130,routine,Routine sign-in
+syn-0131,routine,Routine catalog read
+syn-0132,routine,Routine sign-in
+syn-0133,routine,Routine catalog read
+syn-0134,routine,Sign in before lateral movement
+syn-0135,lateral_movement_candidate,Lateral hop 1 (billing)
+syn-0136,lateral_movement_candidate,Lateral hop 2 (secrets)
+syn-0137,routine,Routine sign-in
+syn-0138,routine,Routine catalog read
+syn-0139,routine,Routine sign-in
+syn-0140,routine,Routine catalog read
+syn-0141,routine,Sign in before lateral movement
+syn-0142,lateral_movement_candidate,Lateral hop 1 (billing)
+syn-0143,lateral_movement_candidate,Lateral hop 2 (secrets)
+syn-0144,routine,Routine sign-in
+syn-0145,routine,Routine catalog read
+syn-0146,unexpected_role_change,Role change using expired approval window
+syn-0147,approved_change,Benign admin approved role change
+syn-0148,approved_change,Benign admin approved role change
+syn-0149,approved_change,Benign admin approved role change
+syn-0150,unexpected_role_change,Role change using expired approval window
+syn-0151,routine,Routine read with near-uncertainty clock offset
+syn-0152,routine,Sign in before lateral movement
+syn-0153,lateral_movement_candidate,Lateral hop 1 (billing)
+syn-0154,lateral_movement_candidate,Lateral hop 2 (secrets)
+syn-0155,unexpected_role_change,Role change using expired approval window
+syn-0156,unexpected_role_change,Role change at exclusive boundary of valid window
+syn-0157,routine,Routine sign-in
+syn-0158,routine,Routine catalog read
+syn-0159,routine,Sign in before lateral movement
+syn-0160,lateral_movement_candidate,Lateral hop 1 (billing)
+syn-0161,lateral_movement_candidate,Lateral hop 2 (secrets)
+syn-0162,routine,Routine read with near-uncertainty clock offset
+syn-0163,unexpected_role_change,Role change at exclusive boundary of valid window
+syn-0164,unexpected_role_change,Role change using expired approval window
+syn-0165,routine,Routine sign-in
+syn-0166,routine,Routine catalog read
+syn-0167,approved_change,Benign admin approved role change
+syn-0168,approved_change,Benign admin approved role change
+syn-0169,approved_change,Benign admin approved role change
+syn-0170,routine,Routine sign-in
+syn-0171,routine,Routine catalog read
+syn-0172,unexpected_role_change,Unapproved role escalation
+syn-0173,review_after_role_change,Read in later session under unapproved role grant
+syn-0174,unexpected_role_change,Role change using expired approval window
+syn-0175,routine,Routine sign-in
+syn-0176,routine,Routine catalog read
+syn-0177,routine,Routine sign-in
+syn-0178,routine,Routine catalog read
+syn-0179,unexpected_role_change,Role change using expired approval window
+syn-0180,routine,Routine sign-in
+syn-0181,routine,Routine catalog read
+syn-0182,routine,Sign in before lateral movement
+syn-0183,lateral_movement_candidate,Lateral hop 1 (billing)
+syn-0184,lateral_movement_candidate,Lateral hop 2 (secrets)
+syn-0185,unexpected_role_change,Role change outside approved scope
+syn-0186,unexpected_role_change,Role change using expired approval window
+syn-0187,approved_change,Benign admin approved role change
+syn-0188,approved_change,Benign admin approved role change
+syn-0189,approved_change,Benign admin approved role change
+syn-0190,approved_change,Benign admin approved role change
+syn-0191,approved_change,Benign admin approved role change
+syn-0192,approved_change,Benign admin approved role change
+syn-0193,approved_change,Benign admin approved role change
+syn-0194,routine,Routine read with near-uncertainty clock offset
+syn-0195,routine,Routine sign-in
+syn-0196,routine,Routine catalog read
+syn-0197,approved_change,Benign admin approved role change
+syn-0198,approved_change,Benign admin approved role change
+syn-0199,routine,Routine read with near-uncertainty clock offset
+syn-0200,unexpected_role_change,Role change using expired approval window
+syn-0201,approved_change,Benign admin approved role change
+syn-0202,approved_change,Benign admin approved role change
+syn-0203,routine,Sign in before lateral movement
+syn-0204,lateral_movement_candidate,Lateral hop 1 (billing)
+syn-0205,lateral_movement_candidate,Lateral hop 2 (secrets)
+syn-0206,routine,Routine sign-in
+syn-0207,routine,Routine catalog read
+syn-0208,unexpected_role_change,Role change at exclusive boundary of valid window
+syn-0209,unexpected_role_change,Role change using expired approval window
+syn-0210,unexpected_role_change,Role change using expired approval window
+syn-0211,routine,Routine read with near-uncertainty clock offset
+syn-0212,unexpected_role_change,Role change outside approved scope
+syn-0213,unexpected_role_change,Role change using expired approval window
+syn-0214,unexpected_role_change,Role change outside approved scope
+syn-0215,unexpected_role_change,Role change outside approved scope
+syn-0216,unexpected_role_change,Role change using expired approval window
+syn-0217,routine,Routine sign-in
+syn-0218,routine,Routine catalog read
+syn-0219,unexpected_role_change,Unapproved role escalation
+syn-0220,review_after_role_change,Read in later session under unapproved role grant
+syn-0221,unexpected_role_change,Role change outside approved scope
+syn-0222,routine,Routine sign-in
+syn-0223,routine,Routine catalog read
+syn-0224,unexpected_role_change,Unapproved role escalation
+syn-0225,review_after_role_change,Read in later session under unapproved role grant
+syn-0226,approved_change,Role reverted to viewer
+syn-0227,routine,Read after role reverted
+syn-0228,routine,Routine sign-in
+syn-0229,routine,Routine catalog read
+syn-0230,routine,Routine read with near-uncertainty clock offset
+syn-0231,unexpected_role_change,Unapproved role escalation
+syn-0232,review_after_role_change,Read in later session under unapproved role grant
+syn-0233,approved_change,Role reverted to viewer
+syn-0234,routine,Read after role reverted
+syn-0235,unexpected_role_change,Role change using expired approval window
+syn-0236,routine,Routine sign-in
+syn-0237,routine,Routine catalog read
+syn-0238,unexpected_role_change,Role change outside approved scope
+syn-0239,unexpected_role_change,Role change at exclusive boundary of valid window
+syn-0240,routine,Routine sign-in
+syn-0241,routine,Routine catalog read
+syn-0242,routine,Routine read with near-uncertainty clock offset
+syn-0243,unexpected_role_change,Role change outside approved scope
+syn-0244,routine,Sign in before lateral movement
+syn-0245,lateral_movement_candidate,Lateral hop 1 (billing)
+syn-0246,lateral_movement_candidate,Lateral hop 2 (secrets)
+syn-0247,routine,Routine read with near-uncertainty clock offset
+syn-0248,routine,Routine sign-in
+syn-0249,routine,Routine catalog read
+syn-0250,unexpected_role_change,Role change outside approved scope
+syn-0251,approved_change,Benign admin approved role change
+syn-0252,approved_change,Benign admin approved role change
+syn-0253,approved_change,Benign admin approved role change
+syn-0254,approved_change,Benign admin approved role change
+syn-0255,approved_change,Benign admin approved role change
+syn-0256,unexpected_role_change,Role change at exclusive boundary of valid window
+syn-0257,unexpected_role_change,Role change at exclusive boundary of valid window
+syn-0258,routine,Routine sign-in
+syn-0259,routine,Routine catalog read
+syn-0260,unexpected_role_change,Unapproved role escalation
+syn-0261,review_after_role_change,Read in later session under unapproved role grant
+syn-0262,approved_change,Role reverted to viewer
+syn-0263,routine,Read after role reverted
+syn-0264,approved_change,Benign admin approved role change
+syn-0265,approved_change,Benign admin approved role change
+syn-0266,approved_change,Benign admin approved role change
+syn-0267,approved_change,Benign admin approved role change
+syn-0268,unexpected_role_change,Role change using expired approval window
+syn-0269,approved_change,Benign admin approved role change
+syn-0270,approved_change,Benign admin approved role change
+syn-0271,routine,Routine sign-in
+syn-0272,routine,Routine catalog read
+syn-0273,routine,Sign in before lateral movement
+syn-0274,lateral_movement_candidate,Lateral hop 1 (billing)
+syn-0275,lateral_movement_candidate,Lateral hop 2 (secrets)
+syn-0276,routine,Sign in before lateral movement
+syn-0277,lateral_movement_candidate,Lateral hop 1 (billing)
+syn-0278,lateral_movement_candidate,Lateral hop 2 (secrets)
+syn-0279,approved_change,Benign admin approved role change
+syn-0280,approved_change,Benign admin approved role change
+syn-0281,approved_change,Benign admin approved role change
+syn-0282,unexpected_role_change,Role change outside approved scope
+syn-0283,routine,Routine read with near-uncertainty clock offset
+syn-0284,unexpected_role_change,Role change outside approved scope
+syn-0285,approved_change,Benign admin approved role change
+syn-0286,approved_change,Benign admin approved role change
+syn-0287,routine,Sign in before lateral movement
+syn-0288,lateral_movement_candidate,Lateral hop 1 (billing)
+syn-0289,lateral_movement_candidate,Lateral hop 2 (secrets)
+syn-0290,unexpected_role_change,Role change outside approved scope
+syn-0291,unexpected_role_change,Role change using expired approval window
+syn-0292,routine,Routine sign-in
+syn-0293,routine,Routine catalog read
+syn-0294,approved_change,Benign admin approved role change
+syn-0295,approved_change,Benign admin approved role change
+syn-0296,approved_change,Benign admin approved role change
+syn-0297,routine,Routine sign-in
+syn-0298,routine,Routine catalog read
+syn-0299,unexpected_role_change,Role change outside approved scope
+syn-0300,approved_change,Benign admin approved role change
+syn-0301,approved_change,Benign admin approved role change
+syn-0302,approved_change,Benign admin approved role change

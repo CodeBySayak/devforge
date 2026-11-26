@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @page {
+    size: letter;
+    margin: 0.4in 0.45in 0.4in 0.45in;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 8.5pt;
+    line-height: 1.25;
+    color: #111;
+    margin: 0;
+    padding: 0;
+  }
+  h1 { font-size: 13pt; margin: 0 0 3px 0; border-bottom: 1.5px solid #2d3748; padding-bottom: 1px; color: #1a202c; }
+  h2 { font-size: 10.5pt; margin: 5px 0 2px 0; color: #1a365d; border-bottom: 1px solid #cbd5e0; padding-bottom: 1px; }
+  h3 { font-size: 9pt; margin: 4px 0 2px 0; color: #2b6cb0; }
+  p { margin: 2px 0 3px 0; }
+  hr { border: 0; border-top: 1px solid #e2e8f0; margin: 3px 0; }
+  pre {
+    background: #f7fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 3px;
+    padding: 3px 4px;
+    font-family: 'SFMono-Regular', Consolas, Menlo, monospace;
+    font-size: 7pt;
+    line-height: 1.1;
+    margin: 2px 0;
+  }
+  code {
+    font-family: monospace;
+    font-size: 7.8pt;
+    background: #edf2f7;
+    padding: 1px 2px;
+    border-radius: 2px;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2px 0;
+    font-size: 7.8pt;
+  }
+  th, td {
+    border: 1px solid #cbd5e0;
+    padding: 1.5px 3.5px;
+    text-align: left;
+  }
+  th { background: #edf2f7; font-weight: 600; }
+  ul { margin: 2px 0 2px 14px; padding: 0; }
+  li { margin-bottom: 1px; }
+  .page-break { page-break-before: always; }
+</style>
+</head>
+<body>
+<h1>Two-Page Project Brief — Key Identity Guard</h1>
+<hr>
+<h2>Page 1: USP, Architecture, and Fallback Video</h2>
+<p><b>Project:</b> Key Identity Guard  </p>
+<p><b>Team:</b> Sayak Ghosh (solo)  </p>
+<p><b>Repository:</b> https://github.com/CodeBySayak/devforge  </p>
+<p><b>Demo entry point:</b> <code>python track4_service.py</code> (stdin/stdout adapter)</p>
+<hr>
+<h3>Unique Selling Proposition</h3>
+<p>Key Identity Guard is a zero-trust post-quantum identity system that enforces dynamic access control on every request using NIST-standardised ML-KEM-768, with a hash-chained audit log whose integrity an operator can verify under the documented state-key trust boundary. It combines an ML-KEM-768 protected-read proof, SHA-256 + HMAC-SHA-256 log integrity, versioned key rotation with an immediate no-grace-period cutoff, authenticated local multi-node revocation simulation, and a pure rule-based detection engine — all using Python's standard library and <code>pqcrypto==0.4.0</code> with zero AI/ML.</p>
+<hr>
+<h3>Architecture</h3>
+<pre><code>Caller ──► track4_service.py (adapter, unchanged from toolkit)
+                  │
+                  ▼
+           team_app.dispatch()
+                  │
+     ┌────────────┼─────────────────────────────────────┐
+     │   track4/                                        │
+     │   validation.py  — type/length/null-byte checks  │
+     │   policy.py      — zero-trust: disabled→deny,    │
+     │                    wrong-owner→deny, default deny │
+     │   store.py       — atomic write (tmp→fsync→      │
+     │                    os.replace) + fcntl.flock      │
+     │   auditlog.py    — SHA-256 chain + HMAC per entry │
+     │   protected.py   — ML-KEM-768 + HMAC-SHA-256     │
+     │   keyring.py     — versioned key ring, rotate op  │
+     │   nodes.py       — 3-node epoch replication       │
+     │   backup.py      — SHA-256+HMAC integrity checks  │
+     │   detect/        — rules.py, clock.py, graph.py   │
+     │   msg/session.py — ephemeral KEM + HKDF + HMAC    │
+     └───────────────────────────────────────────────────┘
+              │
+     State: $TRACK4_STATE_DIR/track4_state/state.json
+     Permissions: dir 0o700, file 0o600</code></pre>
+<p><b>Library versions:</b></p>
+<ul><li>`pqcrypto==0.4.0` — ML-KEM-768 (NIST FIPS 203)</li></ul>
+<ul><li>HMAC-SHA-256 (stdlib `hmac` + `hashlib.sha256`)</li></ul>
+<ul><li>SHA-256 for hash chain (stdlib `hashlib.sha256`)</li></ul>
+<ul><li>RFC 5869 HKDF constructed from stdlib `hmac` (messaging demo)</li></ul>
+<p><b>Working components:</b></p>
+<ul><li>All 5 adapter ops: `setup`, `read`, `revoke`, `audit`, `protected_read` ✓</li></ul>
+<ul><li>Key rotation with immediate cutoff (Goal 1) ✓</li></ul>
+<ul><li>Multi-node revocation + timing with sequential HMAC journal validation (Goal 2) — partial/local simulation</li></ul>
+<ul><li>Crash recovery (Goal 3) ✓</li></ul>
+<ul><li>Backup integrity (Goal 4) ✓</li></ul>
+<ul><li>Log integrity with hash chain + HMAC (Goal 5) ✓</li></ul>
+<ul><li>Detection engine: role-change, lateral movement, clock offset (Goals 6–8) ✓ (P=1.00 R=1.00 on practice; P≈0.80–0.87 R=1.00 on synthetic edge cases; generator & detector by same team — rule consistency shown, not production zero-day claim)</li></ul>
+<ul><li>Replay rejection and request-context recipient check measured (Goal 9; not identity-authenticated) ✓</li></ul>
+<ul><li>159 test methods are included; final Python 3.12 test execution and toolkit validation evidence must be captured before submission</li></ul>
+<p><b>Not supported:</b> Confidentiality and forward secrecy of message contents (Goal 10) — message contents are not encrypted, ephemeral keys discarded but Python cannot guarantee memory erasure; Delivery under loss/reordering (Goal 11); Session resumption (Goal 12) — stateless adapter, no network layer.</p>
+<hr>
+<h3>Accessible Five-Minute Fallback Video Link</h3>
+<p><b>Video link:</b> *(record and paste URL before submission)*  </p>
+<p><b>Duration:</b> 5 minutes  </p>
+<p><b>Access checked:</b> *(confirm before submitting)*</p>
+<p><b>Observed outcome:</b> The demo shows: (1) lost-device scenario — setup → read → revoke → denied read → audit explains denial; (2) <code>protected_read</code> round-trip with ML-KEM-768; (3) <code>verify_log</code> detecting a tampered entry; (4) <code>rotate.py</code> — old version rejected; (5) <code>backup_restore.py</code> detecting a byte-flipped backup; (6) detection report on practice data (P=1.0 R=1.0 F1=1.0, caveat stated).</p>
+<hr>
+<div class="page-break"></div>
+<h2>Page 2: One-Page Threat Model</h2>
+<h3>Assets</h3>
+<p>Protected resource bodies (integrity only — no encryption at rest; stated limitation), audit log (hash-chain + HMAC integrity), <code>key_material</code> (never persisted — derived immediately), <code>audit_key</code> and <code>replication_key</code> (HMAC keys stored in the state file; a full state-file compromise exposes them), access control state (owners, disabled list), backup files, ephemeral session keys (messaging demo).</p>
+<h3>Adversaries</h3>
+<p><b>Unauthorised caller</b> — sends arbitrary JSON to the adapter. <b>Compromised account</b> — valid actor name that should be revoked. <b>Compromised/lost device</b> — the actor can be revoked; in-band re-enrolment is not supported because the adapter does not authenticate owner or administrator proof. <b>State file reader</b> — can read state directory contents, including the audit and replication keys. <b>Log tamperer</b> — modifies <code>state.json</code> on disk. <b>Compromised node</b> — one of 3 replica nodes is modified.</p>
+<h3>Trust Boundaries</h3>
+<p>1. <b>Identity check</b> (<code>policy.evaluate_read</code>) — every request is re-evaluated from persisted state; no session cache.  </p>
+<p>2. <b>State directory</b> — OS filesystem (<code>chmod 0700/0600</code>) prevents other users from reading state files.  </p>
+<p>3. <b>Adapter</b> — only <code>track4_service.py</code> processes input; nothing else is trusted.  </p>
+<p>4. <b>Backup</b> — SHA-256 + HMAC verified before any restore; unverified backup is refused. Backup JSON is authenticated, not encrypted.</p>
+<p>5. <b>Replication</b> — each local journal record is HMAC-authenticated and the full epoch sequence is validated; replicas fail closed if the journal is invalid.</p>
+<h3>Assumptions</h3>
+<p>Clocks are not assumed to be accurate (<code>corrected_time = event_time − clock_offset</code>; ±5 s uncertainty window documented). <code>key_material</code> is provided by a trusted caller at setup; we cannot authenticate the setup caller (adapter interface does not include admin authentication). <code>fcntl.flock</code> serialises concurrent requests within a single container. Admin revoke is called by a trusted operator; operator identity is not authenticated by the adapter.</p>
+<h3>Defenses</h3>
+<table>
+<tr><th>Threat</th><th>Defense</th></tr>
+<tr><td>Unauthorised read</td><td>Default-deny; identity + owner check on every request</td></tr>
+<tr><td>Post-revocation access</td><td>`disabled` list checked first; persists atomically across processes</td></tr>
+<tr><td>Log tamper</td><td>SHA-256 hash chain + per-entry HMAC; `verify_log()` reports first broken index</td></tr>
+<tr><td>Log injection</td><td>JSON escapes all user strings; injection tests confirm single entry per read</td></tr>
+<tr><td>State corruption from crash</td><td>Atomic write (write-tmp → fsync → `os.replace`) + `fcntl.flock`</td></tr>
+<tr><td>`key_material` leakage</td><td>Derived immediately; never stored, logged or returned</td></tr>
+<tr><td>Backup tampering</td><td>SHA-256 + HMAC verified before restore; byte-flip detected</td></tr>
+<tr><td>Body disclosure on deny</td><td>Unknown asset = wrong owner = same `{"decision":"deny"}` response</td></tr>
+<tr><td>ML-KEM ciphertext forgery</td><td>Only matching private key can produce a verifiable HMAC proof</td></tr>
+<tr><td>Message replay</td><td>Per-message nonce tracked; duplicate rejected</td></tr>
+<tr><td>Wrong-recipient delivery</td><td>Message declares a recipient `pk`; receiver rejects a mismatch with its own keypair before application delivery. This does not authenticate an actor-to-key mapping.</td></tr>
+</table>
+<h3>Exclusions and Remaining Risks</h3>
+<p><b>No body encryption at rest or in transit</b> — Python stdlib has no vetted AEAD; bodies and message contents are plaintext protected only by OS file permissions and HMAC integrity. Confidentiality and forward secrecy of message contents are not supported. Mitigation: OS-level disk encryption or TLS in production. <b>Tail truncation</b> — silent removal of the last N log entries is undetectable without an external anchor. <b>State-key compromise</b> — a reader of <code>state.json</code> can obtain <code>audit_key</code> and <code>replication_key</code> and forge the corresponding local HMACs. Filesystem permissions reduce exposure but do not protect against compromise of the service account or complete state directory. <b>Admin auth</b> — <code>revoke</code> does not authenticate the caller in this adapter interface. <b>Synthetic-data-only accuracy</b> — F1=1.0 on 22 events cannot establish production detection accuracy.</p>
+</body>
+</html>
