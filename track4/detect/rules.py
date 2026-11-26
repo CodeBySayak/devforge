@@ -216,11 +216,16 @@ def _find_clock_anomalies(events: list[dict]) -> list[dict]:
         if o1 == 0 and o2 == 0:
             continue
         if check_order_uncertain(e1, e2):
+            identities = sorted(list(set(filter(None, [e1.get("actor", ""), e2.get("actor", "")]))))
+            svcs = sorted(list(set(filter(None, [
+                e1.get("source_service", ""), e1.get("target_service", ""),
+                e2.get("source_service", ""), e2.get("target_service", "")
+            ]))))
             notes.append({
                 "rule":        "order_uncertain",
-                "identity":    "",
+                "identity":    ", ".join(identities) if identities else "system",
                 "event_ids":   [e1["event_id"], e2["event_id"]],
-                "services":    [],
+                "services":    svcs,
                 "explanation": (
                     f"Order of events {e1['event_id']} and {e2['event_id']} is uncertain "
                     f"(corrected times differ by <{UNCERTAINTY_WINDOW_MS}ms; "
