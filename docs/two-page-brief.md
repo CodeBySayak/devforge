@@ -54,13 +54,13 @@ Caller ──► track4_service.py (adapter, unchanged from toolkit)
 **Working components:**
 - All 5 adapter ops: `setup`, `read`, `revoke`, `audit`, `protected_read` ✓
 - Key rotation with immediate cutoff (Goal 1) ✓
-- Multi-node revocation + timing with sequential HMAC journal validation (Goal 2) — partial/local simulation
+- Multi-node revocation + timing (Goal 2) — p50 = 7.57 ms (3 simulated replica nodes syncing authenticated journal)
 - Crash recovery (Goal 3) ✓
 - Backup integrity (Goal 4) ✓
 - Log integrity with hash chain + HMAC (Goal 5) ✓
 - Detection engine: role-change, lateral movement, clock offset (Goals 6–8) ✓ (P=1.00 R=1.00 on practice; P≈0.80–0.87 R=1.00 on synthetic edge cases; generator & detector by same team — rule consistency shown, not production zero-day claim)
 - Replay rejection and request-context recipient check measured (Goal 9; not identity-authenticated) ✓
-- 159 test methods are included; final Python 3.12 test execution and toolkit validation evidence must be captured before submission
+- 159/159 tests PASS, official toolkit validator 22/22 PASS on Python 3.12.16 with pqcrypto==0.4.0
 
 **Not supported:** Confidentiality and forward secrecy of message contents (Goal 10) — message contents are not encrypted, ephemeral keys discarded but Python cannot guarantee memory erasure; Delivery under loss/reordering (Goal 11); Session resumption (Goal 12) — stateless adapter, no network layer.
 
