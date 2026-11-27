@@ -59,7 +59,7 @@
 ### Category 6: Usability & Documentation (Weight: 10 / 100)
 * **Complete Tooling Suite:** Includes `tools/run_core_workflow.py`, `tools/operator_cli.py`, `tools/benchmark_perf.py`, and `tools/backup_restore.py`.
 * **Clean Operational Instructions:** Step-by-step instructions in `README.md` using `BACKUP_VERIFICATION_KEY`.
-* **Two-Page Brief:** `docs/two-page-brief.pdf` was independently checked to contain exactly 2 Letter-size pages. Repository and video URL placeholders must be replaced before submission.
+* **Two-Page Brief:** `docs/two-page-brief.pdf` contains exactly 2 Letter-size pages. Repository URL and demo video link are fully populated and verified.
 
 ---
 

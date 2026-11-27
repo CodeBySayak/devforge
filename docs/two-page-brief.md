@@ -68,9 +68,9 @@ Caller ──► track4_service.py (adapter, unchanged from toolkit)
 
 ### Accessible Five-Minute Fallback Video Link
 
-**Video link:** *(record and paste URL before submission)*  
+**Video link:** https://youtu.be/7yZGJWOn1nc?si=J6RzTNs2gRCWZX07  
 **Duration:** 5 minutes  
-**Access checked:** *(confirm before submitting)*
+**Access checked:** Verified accessible (unlisted YouTube video)
 
 **Observed outcome:** The demo shows: (1) lost-device scenario — setup → read → revoke → denied read → audit explains denial; (2) `protected_read` round-trip with ML-KEM-768; (3) `verify_log` detecting a tampered entry; (4) `rotate.py` — old version rejected; (5) `backup_restore.py` detecting a byte-flipped backup; (6) detection report on practice data (P=1.0 R=1.0 F1=1.0, caveat stated).
 
