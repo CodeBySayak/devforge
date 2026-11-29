@@ -1,7 +1,6 @@
 # Key Identity Guard — Track 4: Trust, but verify
 
-**Yugaantar DevForge Hackathon | Track 4: Post-Quantum Cryptography + Zero-Trust Identity Controls**  
-**Repository:** `scaler/` | **Runtime:** Python 3.12 + `pqcrypto==0.4.0` | **Tests:** 159 test methods included; run on the target Python 3.12 environment to verify
+**Runtime:** Python 3.12 + `pqcrypto==0.4.0` | **Tests:** 159 test methods included; run on the target Python 3.12 environment to verify
 
 ---
 
